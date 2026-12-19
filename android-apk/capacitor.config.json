@@ -1,0 +1,19 @@
+{
+  "appId": "com.tdmilitary.zombies.game",
+  "appName": "TD Zombies",
+  "webDir": "../dist",
+  "backgroundColor": "#141720",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1400,
+      "backgroundColor": "#141720",
+      "androidSplashResourceName": "splash",
+      "showSpinner": false
+    }
+  }
+}

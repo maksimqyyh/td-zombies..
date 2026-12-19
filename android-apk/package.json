@@ -1,0 +1,17 @@
+{
+  "name": "td-zombies-android-apk",
+  "version": "1.0.0",
+  "description": "Tower Defense: Военные vs Зомби — Android APK Wrapper (Capacitor)",
+  "private": true,
+  "scripts": {
+    "sync": "cap sync android",
+    "open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}

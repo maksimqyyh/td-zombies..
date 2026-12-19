@@ -1,0 +1,6 @@
+{
+  "name": "Roblox Studio Web",
+  "description": "Интерактивная 3D-среда разработки и конструктор сцен и Luau-скриптов для Roblox Studio прямо в браузере.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
